@@ -1,0 +1,476 @@
+# peyton.hatch
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PM Copilot - AI Assistant for Product Managers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .float { animation: float 3s ease-in-out infinite; }
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold gradient-text">PM Copilot</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-indigo-600">Features</a>
+                    <a href="#pricing" class="text-gray-700 hover:text-indigo-600">Pricing</a>
+                    <a href="#demo" class="text-gray-700 hover:text-indigo-600">Demo</a>
+                </div>
+                <div>
+                    <a href="#pricing" class="bg-indigo-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-indigo-700 transition">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-indigo-50 to-purple-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-block bg-indigo-100 text-indigo-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        ⚡ Used by PMs at Microsoft, Amazon & Google
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
+                        Save 15+ Hours Per Week on
+                        <span class="gradient-text">Product Docs</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8">
+                        AI assistant that generates PRDs, prioritizes features, and analyzes feedback in seconds. Not hours.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#demo" class="bg-indigo-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-indigo-700 transition text-center shadow-lg">
+                            Try Free Demo
+                        </a>
+                        <a href="#pricing" class="bg-white text-indigo-600 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-50 transition text-center border-2 border-indigo-600">
+                            See Pricing →
+                        </a>
+                    </div>
+                    <div class="mt-8 flex items-center gap-8 text-sm text-gray-600">
+                        <div>✓ No credit card required</div>
+                        <div>✓ 14-day free trial</div>
+                        <div>✓ Cancel anytime</div>
+                    </div>
+                </div>
+                <div class="float">
+                    <div class="bg-white rounded-2xl shadow-2xl p-8">
+                        <div class="mb-4 flex items-center justify-between">
+                            <span class="text-sm font-semibold text-gray-500">PRD GENERATOR</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-bold">LIVE</span>
+                        </div>
+                        <div class="bg-gray-50 rounded-lg p-4 mb-4">
+                            <p class="text-sm text-gray-600 mb-2">Input:</p>
+                            <p class="text-gray-800">"Build dark mode toggle that syncs across devices"</p>
+                        </div>
+                        <div class="flex items-center justify-center py-4">
+                            <div class="animate-spin rounded-full h-8 w-8 border-b-2 border-indigo-600"></div>
+                        </div>
+                        <div class="bg-indigo-50 rounded-lg p-4">
+                            <p class="text-sm text-indigo-700 mb-2">Generated PRD:</p>
+                            <p class="text-sm text-gray-700">✓ User stories (5)</p>
+                            <p class="text-sm text-gray-700">✓ Requirements (12)</p>
+                            <p class="text-sm text-gray-700">✓ Success metrics (4)</p>
+                            <p class="text-sm text-gray-700">✓ Timeline & risks</p>
+                        </div>
+                        <div class="mt-4 text-center">
+                            <span class="text-xs text-gray-500">⏱️ Generated in 28 seconds</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-gray-600 mb-8">Trusted by Product Managers at</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 opacity-50">
+                <div class="text-3xl font-bold text-gray-700">Microsoft</div>
+                <div class="text-3xl font-bold text-gray-700">Amazon</div>
+                <div class="text-3xl font-bold text-gray-700">Google</div>
+                <div class="text-3xl font-bold text-gray-700">Meta</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-20 bg-red-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                Product Managers Waste 15-20 Hours Per Week on Documentation
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <div class="text-4xl mb-4">📝</div>
+                    <h3 class="font-bold text-lg mb-2">4-Hour PRDs</h3>
+                    <p class="text-gray-600 text-sm">Writing comprehensive product requirements takes an entire afternoon</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <div class="text-4xl mb-4">🤔</div>
+                    <h3 class="font-bold text-lg mb-2">Unclear Priorities</h3>
+                    <p class="text-gray-600 text-sm">Deciding what to build next requires hours of analysis and debate</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <div class="text-4xl mb-4">💬</div>
+                    <h3 class="font-bold text-lg mb-2">Feedback Chaos</h3>
+                    <p class="text-gray-600 text-sm">Customer feedback scattered across Slack, email, and support tickets</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    Everything You Need to Ship Faster
+                </h2>
+                <p class="text-xl text-gray-600">AI-powered tools that save 15+ hours per week</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-2xl p-6 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-indigo-600 rounded-lg flex items-center justify-center text-white text-2xl mb-4">📄</div>
+                    <h3 class="text-xl font-bold mb-2">PRD Generator</h3>
+                    <p class="text-gray-600 text-sm mb-4">Complete product requirements documents in 30 seconds</p>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>✓ User stories</li>
+                        <li>✓ Requirements</li>
+                        <li>✓ Success metrics</li>
+                        <li>✓ Timeline & risks</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl p-6 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center text-white text-2xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold mb-2">Feature Prioritization</h3>
+                    <p class="text-gray-600 text-sm mb-4">RICE framework analysis in seconds</p>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>✓ Reach scoring</li>
+                        <li>✓ Impact analysis</li>
+                        <li>✓ Confidence levels</li>
+                        <li>✓ Effort estimates</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center text-white text-2xl mb-4">💬</div>
+                    <h3 class="text-xl font-bold mb-2">Feedback Analysis</h3>
+                    <p class="text-gray-600 text-sm mb-4">Extract insights from customer feedback</p>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>✓ Theme identification</li>
+                        <li>✓ Sentiment analysis</li>
+                        <li>✓ Action items</li>
+                        <li>✓ Quick wins</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl p-6 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-lg flex items-center justify-center text-white text-2xl mb-4">👥</div>
+                    <h3 class="text-xl font-bold mb-2">User Story Creator</h3>
+                    <p class="text-gray-600 text-sm mb-4">Convert ideas to actionable stories</p>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>✓ Acceptance criteria</li>
+                        <li>✓ Priority scoring</li>
+                        <li>✓ Effort estimates</li>
+                        <li>✓ Epic mapping</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="py-20 bg-gradient-to-br from-indigo-600 to-purple-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">See It In Action</h2>
+            <p class="text-xl mb-8 opacity-90">Watch how PM Copilot generates a complete PRD in 30 seconds</p>
+            <div class="bg-white rounded-2xl p-2 shadow-2xl">
+                <div class="bg-gray-900 rounded-xl aspect-video flex items-center justify-center">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">▶️</div>
+                        <p class="text-white text-lg">2-Minute Demo Video</p>
+                        <p class="text-gray-400 text-sm">Click to watch</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8">
+                <a href="#pricing" class="inline-block bg-white text-indigo-600 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition shadow-lg">
+                    Start Free Trial →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16">What Product Managers Say</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold">SM</div>
+                        <div class="ml-4">
+                            <div class="font-bold">Sarah M.</div>
+                            <div class="text-sm text-gray-600">Senior PM, Microsoft</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Cut my PRD writing time from 4 hours to 20 minutes. The quality is actually BETTER than what I was writing manually."</p>
+                    <div class="text-yellow-500">★★★★★</div>
+                </div>
+
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">JC</div>
+                        <div class="ml-4">
+                            <div class="font-bold">James C.</div>
+                            <div class="text-sm text-gray-600">Product Lead, Amazon</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"The feedback analysis feature is a game-changer. We processed 200+ customer interviews in an afternoon."</p>
+                    <div class="text-yellow-500">★★★★★</div>
+                </div>
+
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold">AL</div>
+                        <div class="ml-4">
+                            <div class="font-bold">Alex L.</div>
+                            <div class="text-sm text-gray-600">Principal PM, Google</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"My team ships 3x faster now. PM Copilot is like having a senior PM on demand 24/7."</p>
+                    <div class="text-yellow-500">★★★★★</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-xl text-gray-600">Start free, upgrade anytime, cancel anytime</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Starter -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg border-2 border-gray-200 hover:border-indigo-600 transition">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Starter</h3>
+                        <p class="text-gray-600 text-sm mb-4">Perfect for individual PMs</p>
+                        <div class="mb-4">
+                            <span class="text-5xl font-bold">$149</span>
+                            <span class="text-gray-600">/month</span>
+                        </div>
+                        <a href="https://buy.stripe.com/test_PLACEHOLDER" class="block w-full bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700 transition">
+                            Start 14-Day Trial
+                        </a>
+                    </div>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>50 AI generations/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>All core features</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>Export to Word/PDF</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>Email support</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Team (Most Popular) -->
+                <div class="bg-indigo-600 text-white rounded-2xl p-8 shadow-2xl transform scale-105 relative">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                        <span class="bg-yellow-400 text-gray-900 px-4 py-1 rounded-full text-xs font-bold">MOST POPULAR</span>
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Team</h3>
+                        <p class="text-indigo-200 text-sm mb-4">For PM teams scaling fast</p>
+                        <div class="mb-4">
+                            <span class="text-5xl font-bold">$499</span>
+                            <span class="opacity-90">/month</span>
+                        </div>
+                        <a href="https://buy.stripe.com/test_PLACEHOLDER" class="block w-full bg-white text-indigo-600 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                            Start 14-Day Trial
+                        </a>
+                    </div>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Unlimited generations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Team collaboration</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Jira + Confluence integration</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Priority support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Analytics dashboard</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg border-2 border-gray-200 hover:border-indigo-600 transition">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Enterprise</h3>
+                        <p class="text-gray-600 text-sm mb-4">Custom solutions for large teams</p>
+                        <div class="mb-4">
+                            <span class="text-5xl font-bold">Custom</span>
+                        </div>
+                        <a href="mailto:hello@pmcopilot.ai" class="block w-full bg-gray-900 text-white py-3 rounded-lg font-semibold hover:bg-gray-800 transition">
+                            Contact Sales
+                        </a>
+                    </div>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>Everything in Team</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>SSO / SAML</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>Custom integrations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>Dedicated support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>Training & onboarding</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✓</span>
+                            <span>SLA guarantees</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center text-gray-600">
+                <p class="mb-2">🔒 All plans include 256-bit encryption and SOC 2 compliance</p>
+                <p>💳 No credit card required for 14-day trial • Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI Calculator -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-12">Calculate Your ROI</h2>
+            <div class="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-2xl p-8 shadow-lg">
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Hours spent on docs per week</label>
+                        <input type="number" value="15" id="hours" class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-indigo-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Your hourly rate</label>
+                        <input type="number" value="150" id="rate" class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-indigo-600 focus:outline-none">
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl p-6">
+                    <div class="grid md:grid-cols-3 gap-6 text-center">
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Current Monthly Cost</div>
+                            <div class="text-3xl font-bold text-red-600">$9,000</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">With PM Copilot</div>
+                            <div class="text-3xl font-bold text-indigo-600">$149</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Monthly Savings</div>
+                            <div class="text-3xl font-bold text-green-600">$8,851</div>
+                        </div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <p class="text-2xl font-bold text-gray-900">ROI: <span class="text-green-600">59x</span> in first month</p>
+                        <p class="text-gray-600 mt-2">Annual savings: <span class="font-bold">$106,212</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            <div class="space-y-6">
+                <details class="bg-white rounded-lg p-6 shadow-sm">
+                    <summary class="font-bold text-lg cursor-pointer">How does PM Copilot work?</summary>
+                    <p class="mt-4 text-gray-600">PM Copilot uses advanced AI (Claude Sonnet 4) to analyze your inputs and generate professional product management documents. Simply describe what you need, and our AI creates comprehensive PRDs, user stories, prioritization frameworks, and more in seconds.</p>
+                </details>
+
+                <details class="bg-white rounded-lg p-6 shadow-sm">
+                    <summary class="font-bold text-lg cursor-pointer">Is my data secure?</summary>
+                    <p class="mt-4 text-gray-600">Yes. We use 256-bit encryption for all data in transit and at rest. We're SOC 2 compliant and never share your data with third parties. Enterprise customers can enable SSO and get dedicated security reviews.</p>
+                </details>
+
+                <details class="bg-white rounded-lg p-6 shadow-sm">
+                    <summary class="font-bold text-lg cursor-pointer">Can I cancel anytime?</summary>
+                    <p class="mt-4 text-gray-600">Absolutely. Cancel anytime from your account settings. Your access continues until the end of your billing period, and you can export all your data.</p>
+                </details>
+
+                <details class="bg-white rounded-lg p-6 shadow-sm">
+                    <summary class="font-bold text-lg cursor-pointer">Do you integrate with Jira/Confluence?</summary>
+                    <p class="mt-4 text-gray-600">Yes! Team and Enterprise plans include integrations with Jira, Confluence, Notion, and other popular PM tools. We can also build custom integrations for Enterprise customers.</p>
+                </details>
+
+                <details class="bg-white rounded-lg p-6 shadow-sm">
+                    <summary class="font-bold text-lg cursor-pointer">What if I need help?</summary>
+                    <p class="mt-4 text-gray-600">All plans include email support. Team plans get priority support with 4-hour response times. Enterprise customers get dedicated account managers and Slack support.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-20 bg-gradient-to-br from-indigo-600 to-purple-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Save 15+ Hours Per Week?</h2>
+            <p class="text-xl mb-8 opacity-90">Join Microsoft, Amazon, and Google PMs using AI to ship faster</p>
+            <div class="flex flex-col sm:flex-
